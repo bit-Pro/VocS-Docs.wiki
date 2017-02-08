@@ -20,3 +20,9 @@ Management vs. Leadership: Five Ways They Are Different
 
 http://www.strategy-business.com/blog/The-Hidden-Curriculum-of-Work  
 The Hidden Curriculum of Work
+
+https://itsyourturnblog.com/lets-stop-calling-them-soft-skills-9cc27ec09ecb#.qfvz9aojn  
+Real Skills (not soft skills)
+
+http://ajjuliani.com/are-we-waiting-too-long-to-give-students-a-choice-in-their-learning/  
+21st Century Skills
