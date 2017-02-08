@@ -2,7 +2,7 @@
 
 ##Books
 
-_Turn the Ship Around_ by L. David Marquet  
+[_Turn the Ship Around_](https://www.amazon.com/Turn-Ship-Around-Building-Breaking/dp/0241250943/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=) by [L. David Marquet](http://www.davidmarquet.com/)  
 A leadership book with a bit of difference.
 
 ##Websites
